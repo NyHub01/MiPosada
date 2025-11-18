@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fiesta y Posada 🎄🤍</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="container">
+
+    <img src="Alan.png" alt="Cumpleaños Alan" class="hero-img">
+
+    <button id="btn-musica" class="btn musica-btn">Activar música</button>
+
+    <audio id="musica" src="navidad.mp3"></audio>
+    
+    <p class="texto-intro">
+      Este año toca fiesta doble: mi cumpleaños y nuestra posada. ¡Ven a compartir este bonito día en familia! &lt;3
+    </p>
+
+    <img src="ubicacion.png" class="ubicacion-icon" alt="Ubicación">
+
+    <div class="mapa-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!4v1731979200!6m8!1m7!1suBnAR6quDwbw1bkW8tYAiA!2m2!1d25.7289354!2d-100.351179!3f28.49!4f0!5f0.7820865974624263"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <a href="https://www.google.com/maps/place/Aztlán/@25.7289354,-100.351179" class="btn ubicacion-btn" target="_blank">Ver ubicación</a>
+
+    <p class="faltan-text">Faltan...</p>
+
+    <div class="contador">
+      <div class="bloque"><span id="dias">0</span><p>días</p></div>
+      <div class="bloque"><span id="horas">0</span><p>horas</p></div>
+      <div class="bloque"><span id="minutos">0</span><p>minutos</p></div>
+      <div class="bloque"><span id="segundos">0</span><p>segundos</p></div>
+    </div>
+
+    <img src="asistencia.png" alt="Confirmar asistencia" class="asistencia-img">
+
+    <div class="botones-asistencia">
+      <a id="confirmar" class="btn asistencia-btn">Confirmar asistencia</a>
+      <a id="no-asistir" class="btn asistencia-btn">No podré asistir</a>
+    </div>
+
+    <img src="navidad.png" alt="Navidad" class="navidad-icon">
+<img src="kahoot.png" alt="Kahoot" class="kahoot-img">
+
+  </div>
+
+  <img src="show.png" alt="Show especial" class="show-img">
+
+  <div id="snow"></div>
+
+  <div class="gorro-container">
+    <img src="gorro.gif" alt="Gorro" class="gorro-gif">
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+

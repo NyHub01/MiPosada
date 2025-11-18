@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+
+body {
+    background: #f1ebd5;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    text-align: center;
+    box-sizing: border-box;
+  }
+    
+
+  .hero-img {
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    margin-top: -20px; /* si quieres que siga un poco arriba */
+  }
+  
+        
+  
+  .texto-intro {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    color: #5a4637;
+    margin-top: 30px;
+  }
+  
+  
+  .ubicacion-icon {
+    width: 90px;
+    margin: 20px auto 10px;
+    display: block;
+  }
+  
+  .mapa-container iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 12px;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #b7594d;
+    color: #d8c48a;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px 0;
+    font-family: 'Cinzel', serif;
+  }
+  
+  .contador {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  
+  .bloque {
+    background: #b7594d;
+    padding: 10px;
+    width: 22%;
+    border-radius: 8px;
+    color: #d8c48a;
+  }
+  
+  .bloque span {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+  }
+  
+  .bloque p {
+    margin: 0;
+    font-size: 12px;
+  }
+  
+  .asistencia-img {
+    width: 100%;
+    margin-top: -30px;
+  }
+  
+  .botones-asistencia {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -70px;
+  }
+  
+  .faltan-text {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    color: #5a4637;
+    margin-top: 60px;
+  }
+  
+  .faltan-text {
+    margin-bottom: -70px; /* prueba también -5px o -15px */
+  }
+  
+  .navidad-icon {
+    width: 150px;      /* tamaño pequeño */
+    margin: 20px auto -60px;
+    display: block;
+  }
+  
+  .kahoot-img {
+    width: 300%;       /* que sea grande pero no enorme */
+    max-width: 300px;
+    margin: 10px auto;
+    display: block;
+  }
+  
+  .musica-btn {
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+    margin-top: -60px; /* súbelo hacia arriba */
+  }
+  
+  #snow {
+    pointer-events: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+  }
+  
+  .snowflake {
+    position: absolute;
+    top: -10px;
+    font-size: 10px;
+    opacity: 0.9;
+    color: #a8dbff;  /* celestito */
+    text-shadow: 0 0 6px rgba(168, 219, 255, 0.8); /* brillo */
+    animation: caer linear infinite;
+  }
+  
+  @keyframes caer {
+    0% {
+      transform: translateY(-10px) rotate(0deg);
+    }
+    100% {
+      transform: translateY(110vh) rotate(360deg);
+    }
+  }
+
+  .gorro-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; /* separa el gif del contenido anterior */
+    margin-bottom: 20px; /* espacio al final */
+  }
+  
+  .gorro-gif {
+    width: 80%; /* tamaño grande, pero sin salirse */
+    max-width: 350px; /* límite para no pasarse */
+    height: auto;
+  }
+
+  .show-img {
+    display: block;
+    position: relative;
+    left: -10px;   /* mueve la imagen 40px a la izquierda */
+    width: 500px;;   /* mejor usar auto o max-width para evitar overflow raro */
+    max-width: 100%;
+  }
+  
+  
